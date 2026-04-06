@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Site</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+        }
+
+        h1 {
+            text-align: center;
+            color: #000000;
+        }
+
+        .heart {
+            width: 150px;
+            height: 150px;
+            background-color: red;
+            position: relative;
+            transform: rotate(-45deg);
+            margin-top: 20px;
+        }
+
+        .heart::before,
+        .heart::after {
+            content: "";
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            background-color: red;
+            border-radius: 50%;
+        }
+
+        .heart::before {
+            top: -75px;
+            left: 0;
+        }
+
+        .heart::after {
+            left: 75px;
+            top: 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Olá, meu nome é Ícaro, eu criei esse site e eu amo muito a Raíssa, o Y</h1>
+    <div class="heart"></div>
+</body>
+</html>
